@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+</head>
+<body>
+
+    <!-- En-tête et barre de navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travaux</a></li>
+                <li><a href="#resume">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section d'accueil -->
+    <section id="home">
+        <h1>Bienvenue sur mon site personnel</h1>
+        <p>Je suis un développeur web passionné, j’aime donner vie à des expériences interactives sur le web..</p>
+
+     <!-- Exemple d’intégration vidéo -->
+      <h3>Vidéo </h3>
+      <video controls width="400"
+           src="https://cdn.pixabay.com/video/2019/05/06/23355-334950213_large.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+       </video>
+
+      <!-- Exemple d’intégration audio -->
+        <h3>audio</h3>
+       <audio controls>
+        <source src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3" type="audio/mpeg">
+          Votre navigateur ne supporte pas la lecture audio.
+         </audio>
+
+
+    <!-- Section À propos -->
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <p>Je suis étudiant en développement web. J’aime apprendre de nouvelles technologies et créer des projets utiles.</p>
+
+        <h3>Mes compétences :</h3>
+        <ul>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+            <li>Git / GitHub</li>
+            <li>PHP & MySQL</li>
+        </ul>
+    </section>
+
+    <!-- Section Travaux -->
+    <section id="work">
+        <h2>Mes projets</h2>
+        <p>Voici quelques-uns de mes récents travaux :</p>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Projet</th>
+                    <th>Description</th>
+                    <th>Lien</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Site de recettes</td>
+                    <td>Un site pour partager et noter des recettes.</td>
+                    <td><a href="recettes.html">Voir</a></td>
+                </tr>
+                <tr>
+                    <td>Portfolio</td>
+                    <td>Un site personnel présentant mes réalisations.</td>
+                    <td><a href="portfolio.html">Voir</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section CV -->
+    <section id="resume">
+        <h2>Mon parcours</h2>
+        <ol>
+            <li>2022 : diplomé en genie electrique </li>
+            <li>2023 : Formation en développement web</li>
+            <li>2024 : Stage en entreprise</li>
+            <li>2025 : Création de projets personnels</li>
+        </ol>
+    </section>
+
+    <!-- Section Contact (Formulaire HTML) -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Formulaire de contact</legend>
+                <label for="name">Nom :</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="subject">Sujet :</label><br>
+                <input type="text" id="subject" name="subject"><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="4" cols="40" required></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+            </fieldset>
+        </form>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2025 Mon Portfolio — Tous droits réservés.</p>
+        <p><a href="#home">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>
